@@ -24,5 +24,9 @@ Tools Used
 Project File
 The packaged Tableau workbook is available as `Book1.twbx`. Open it using Tableau Desktop to explore the dashboards.
 
+Dashboard Preview
+
+[Indian Road Accident Analysis Dashboard](dashboard-preview.png)
+
 Author
 Revati Shinde
